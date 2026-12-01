@@ -91,7 +91,7 @@ function resetGame() {
   }
 }
 
-function resetScorea() {
+function resetScore() {
   scoreX = 0;
   score0 = 0;
   scoreTies = 0;
