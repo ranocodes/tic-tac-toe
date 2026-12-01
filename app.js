@@ -3,13 +3,13 @@ let currentPlayer = "X";
 let gameActive = true;
 
 let scoreX = 0;
-let score0 = 0;
+let scoreO = 0;
 let scoreTies = 0;
 
 const cells = document.querySelectorAll(".cell");
 const statusText = document.getElementById("status");
 const scoreXText = document.getElementById("score-x");
-const score0Text = document.getElementById("score-o");
+const scoreOText = document.getElementById("score-o");
 const scoreTiesText = document.getElementById("score-ties");
 
 function makeMove(index) {
@@ -52,7 +52,7 @@ function makeMove(index) {
 }
 
 function checkLine(a, b, c) {
-  if (board[a] === "" && board[a] === board[b] && board[a] === board[c]) {
+  if (board[a] !== "" && board[a] === board[b] && board[a] === board[c]) {
     cells[a].classList.add("win");
     cells[b].classList.add("win");
     cells[c].classList.add("win");
@@ -93,10 +93,10 @@ function resetGame() {
 
 function resetScore() {
   scoreX = 0;
-  score0 = 0;
+  scoreO = 0;
   scoreTies = 0;
   scoreXText.innerText = "0";
-  score0Text.innerText = "0";
+  scoreOText.innerText = "0";
   scoreTiesText.innerText = "0";
   resetGame();
 }
