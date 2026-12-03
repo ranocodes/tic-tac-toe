@@ -12,7 +12,7 @@ i specificaly built these project to practice and strenthen my javascript founda
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/ranocodes/tic-tac-toe
    ```
 2. Open the project folder:
    ```bash
